@@ -1,0 +1,29 @@
+# Dependências
+node_modules/
+
+# Build e ferramentas de desenvolvimento
+dist/
+.vite/
+*.tsbuildinfo
+coverage/
+
+# Arquivos locais e segredos
+.env
+.env.*
+!.env.example
+*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Sistema e editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Artefatos temporários do workspace
+work/
+outputs/
